@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Replace the content value below with your Google Search Console verification token,
+       then commit and push this file. -->
+  <meta name="google-site-verification" content="REPLACE_WITH_YOUR_VERIFICATION_TOKEN" />
+  <title>Tap or Die - Neon Reflex Game</title>
+  <meta name="description" content="Tap or Die is a fast neon reflex game. Tap safe blue targets, dodge deadly red hazards, and survive as long as you can. Free on Google Play." />
+  <style>
+    :root { --bg:#0a0a14; --card:#12122a; --neon:#00e5ff; --pink:#ff2d95; --gold:#ffd700; --text:#e8e8f0; --muted:#a0a0b8; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+           background:radial-gradient(ellipse at top,#1a1a3a 0%,var(--bg) 70%); color:var(--text);
+           min-height:100vh; }
+    .wrap { max-width:900px; margin:0 auto; padding:32px 20px 64px; }
+    header { text-align:center; padding:24px 0 40px; }
+    h1 { font-size:48px; margin:0; letter-spacing:2px;
+         background:linear-gradient(90deg,var(--neon),var(--pink)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .tag { color:var(--muted); font-size:18px; margin-top:8px; }
+    .badge { display:inline-block; margin-top:16px; padding:8px 16px; border:1px solid var(--neon);
+             border-radius:999px; color:var(--neon); font-size:14px; }
+    section { background:var(--card); border:1px solid #2a2a4a; border-radius:16px;
+              padding:28px 24px; margin:20px 0; }
+    h2 { color:var(--neon); margin-top:0; }
+    p { line-height:1.7; color:var(--text); }
+    ul { line-height:1.8; }
+    .modes { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin-top:12px; }
+    .mode { background:#0d0d22; border:1px solid #2a2a4a; border-radius:12px; padding:16px; }
+    .mode strong { color:var(--gold); }
+    .cta { text-align:center; margin:32px 0; }
+    .btn { display:inline-block; padding:14px 28px; border-radius:12px; font-weight:700;
+           text-decoration:none; margin:6px; }
+    .btn.primary { background:linear-gradient(90deg,var(--neon),var(--pink)); color:#000; }
+    .btn.secondary { border:1px solid var(--neon); color:var(--neon); }
+    footer { text-align:center; color:var(--muted); font-size:14px; margin-top:40px; }
+    a { color:var(--neon); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>TAP OR DIE</h1>
+      <p class="tag">A fast neon reflex game. Tap safe. Dodge deadly. Survive.</p>
+      <span class="badge">Free on Google Play</span>
+    </header>
+
+    <section>
+      <h2>About Tap or Die</h2>
+      <p>Tap or Die is a mobile reflex game. Blue targets are safe: tap them before they
+         reach the bottom to score points. Missing a blue target costs one life. Red hazards
+         are deadly: touch one and the run ends at once, so let them pass. Tap green bonuses
+         for extra points and a streak boost. Every 15 seconds a gold booster appears for
+         +1 life, bonus points, and slow motion. Hurdle barriers also drop every 15 seconds.</p>
+      <p>You have 3 lives. Simple to learn, hard to master. Track your personal best,
+         accuracy, longest streak, boosters caught, and hurdles dodged.</p>
+    </section>
+
+    <section>
+      <h2>Game Modes</h2>
+      <div class="modes">
+        <div class="mode"><strong>STANDARD</strong><br>Classic 3-lane reflex run.</div>
+        <div class="mode"><strong>OVERDRIVE</strong><br>Faster waves, 4 lanes, double points.</div>
+        <div class="mode"><strong>VORTEX</strong><br>Drifting hazards, extreme speed, triple points.</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Privacy and Contact</h2>
+      <p>Tap or Die does not require an account. Game progress, scores, coins, lives, and
+         settings are stored only on your device. Ads are served by Google AdMob. See the
+         <a href="privacy-policy.html">Privacy Policy</a> for full details.</p>
+      <p>Developer: Shivam Rawat<br>
+         Email: <a href="mailto:shivamrawat829@gmail.com">shivamrawat829@gmail.com</a><br>
+         GitHub: <a href="https://github.com/shivamrawat829" rel="noopener">github.com/shivamrawat829</a></p>
+    </section>
+
+    <div class="cta">
+      <a class="btn primary" href="https://play.google.com/store" rel="noopener">Get it on Google Play</a>
+      <a class="btn secondary" href="privacy-policy.html">Privacy Policy</a>
+    </div>
+
+    <footer>
+      &copy; 2026 Shivam Rawat. All rights reserved. &middot; Tap or Die
+    </footer>
+  </div>
+</body>
+</html>
